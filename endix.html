@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tong-its</title>
+  <link href="https://fonts.googleapis.com/css2?family=Almendra&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="lobby" class="screen active">
+    <h1>Tong-its</h1>
+    <input id="name" maxlength="14" placeholder="Pangalan mo" autocomplete="off">
+    <button id="btnSolo" class="btn">Solo (laban sa computer)</button>
+    <button id="btnCreate" class="btn">Gumawa ng kwarto</button>
+    <div class="row">
+      <input id="code" maxlength="4" placeholder="CODE" autocomplete="off">
+      <button id="btnJoin" class="btn small">Sumali</button>
+    </div>
+    <p id="msg" class="msg"></p>
+  </main>
+
+  <main id="room" class="screen">
+    <h1>Kwarto</h1>
+    <p>Code: <b id="roomCode" class="big">----</b></p>
+    <ul id="players"></ul>
+    <p id="wait"></p>
+    <button id="btnStart" class="btn" hidden>Simulan</button>
+    <button id="btnLeave" class="btn ghost">Umalis</button>
+  </main>
+
+  <main id="game" class="screen">
+    <div id="opps"></div>
+    <div id="status"></div>
+    <div id="center">
+      <div id="deck"></div>
+      <div id="pile"></div>
+    </div>
+    <div id="melds"></div>
+    <div id="hand"></div>
+    <div id="actions">
+      <button id="btnDraw" class="btn small">Bunot</button>
+      <button id="btnTake" class="btn small">Kunin tapon</button>
+      <button id="btnMeld" class="btn small">Baba</button>
+      <button id="btnDiscard" class="btn small">Itapon</button>
+      <button id="btnArrange" class="btn small">Ayusin</button>
+    </div>
+    <p id="toast"></p>
+    <div id="actions2">
+      <button id="btnAgain" class="btn small" hidden>Ulit</button>
+      <button id="btnBack" class="btn small ghost">Umalis</button>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
